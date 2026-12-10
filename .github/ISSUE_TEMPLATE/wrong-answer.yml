@@ -1,0 +1,31 @@
+name: Wrong or made up answer
+description: A skill invented something, missed something or gave advice that would not help
+labels: [bug]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options: [why-no-reply, linkedin-rewrite, interview-questions, resume-from-everything]
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: AI app
+      placeholder: claude.ai, Claude Code, Cursor, Codex...
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: What you pasted
+      description: Remove names, phone numbers, emails and addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What came back, and what you expected
+    validations:
+      required: true

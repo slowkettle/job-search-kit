@@ -1,0 +1,22 @@
+name: Skill idea
+description: A new skill for the job search
+labels: [idea]
+body:
+  - type: textarea
+    id: who
+    attributes:
+      label: Who it helps and when
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: What they give it
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What they get back
+    validations:
+      required: true
